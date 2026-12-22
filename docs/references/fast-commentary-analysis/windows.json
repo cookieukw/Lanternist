@@ -1,0 +1,23 @@
+{
+  "duration": 602.541,
+  "third_start": 401.694,
+  "third_end": 602.541,
+  "third_first_half_end": 502.11750000000006,
+  "windows": {
+    "01-opening": {
+      "start": 0.0,
+      "end": 120.0,
+      "reason": "primeiros 2 minutos"
+    },
+    "02-middle": {
+      "start": 241.27050000000003,
+      "end": 361.2705,
+      "reason": "2 minutos centrados no meio do vídeo"
+    },
+    "03-third-first-half-middle": {
+      "start": 391.90575,
+      "end": 511.90575,
+      "reason": "janela de 2 minutos centrada no meio da primeira metade do terceiro terço; atravessa 9,8 s do limite porque essa metade tem 100,4 s"
+    }
+  }
+}

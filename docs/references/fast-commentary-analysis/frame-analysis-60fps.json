@@ -1,0 +1,214 @@
+{
+  "01-opening": {
+    "source_window": {
+      "start": 0.0,
+      "end": 120.0,
+      "reason": "primeiros 2 minutos"
+    },
+    "frames_at_60fps": 7200,
+    "duration_seconds": 120.0,
+    "candidate_edit_events": 47,
+    "strong_changes_ge_75": 28,
+    "hard_changes_ge_110": 10,
+    "events_seconds": [
+      5.05,
+      10.467,
+      11.733,
+      13.667,
+      16.417,
+      17.133,
+      18.733,
+      19.333,
+      19.95,
+      20.5,
+      25.4,
+      25.933,
+      27.917,
+      32.017,
+      33.217,
+      33.85,
+      34.383,
+      35.067,
+      36.267,
+      37.083,
+      37.6,
+      46.733,
+      48.283,
+      49.05,
+      52.3,
+      56.8,
+      59.217,
+      61.483,
+      65.0,
+      70.9,
+      72.2,
+      73.233,
+      78.483,
+      81.35,
+      83.617,
+      85.233,
+      94.217,
+      96.433,
+      98.717,
+      102.367,
+      105.083,
+      105.883,
+      116.533,
+      117.35,
+      117.917,
+      118.55,
+      119.483
+    ],
+    "hard_events": [
+      {
+        "time": 5.05,
+        "score": 224.4
+      },
+      {
+        "time": 20.5,
+        "score": 167.7
+      },
+      {
+        "time": 25.933,
+        "score": 136.3
+      },
+      {
+        "time": 27.917,
+        "score": 117.4
+      },
+      {
+        "time": 49.05,
+        "score": 141.3
+      },
+      {
+        "time": 59.217,
+        "score": 140.9
+      },
+      {
+        "time": 94.217,
+        "score": 113.2
+      },
+      {
+        "time": 105.883,
+        "score": 188.8
+      },
+      {
+        "time": 117.35,
+        "score": 138.7
+      },
+      {
+        "time": 119.483,
+        "score": 118.9
+      }
+    ],
+    "median_event_spacing_seconds": 1.608
+  },
+  "02-middle": {
+    "source_window": {
+      "start": 241.27050000000003,
+      "end": 361.2705,
+      "reason": "2 minutos centrados no meio do vídeo"
+    },
+    "frames_at_60fps": 7200,
+    "duration_seconds": 120.0,
+    "candidate_edit_events": 24,
+    "strong_changes_ge_75": 11,
+    "hard_changes_ge_110": 4,
+    "events_seconds": [
+      1.833,
+      4.933,
+      6.1,
+      6.883,
+      7.65,
+      15.467,
+      20.583,
+      21.967,
+      23.167,
+      23.783,
+      26.933,
+      27.55,
+      28.383,
+      29.6,
+      44.383,
+      70.917,
+      82.933,
+      89.367,
+      92.4,
+      96.467,
+      96.983,
+      97.9,
+      99.133,
+      112.567
+    ],
+    "hard_events": [
+      {
+        "time": 6.883,
+        "score": 148.5
+      },
+      {
+        "time": 26.933,
+        "score": 112.9
+      },
+      {
+        "time": 27.55,
+        "score": 137.0
+      },
+      {
+        "time": 112.567,
+        "score": 229.4
+      }
+    ],
+    "median_event_spacing_seconds": 1.383
+  },
+  "03-third-first-half-middle": {
+    "source_window": {
+      "start": 391.90575,
+      "end": 511.90575,
+      "reason": "janela de 2 minutos centrada no meio da primeira metade do terceiro terço; atravessa 9,8 s do limite porque essa metade tem 100,4 s"
+    },
+    "frames_at_60fps": 7200,
+    "duration_seconds": 120.0,
+    "candidate_edit_events": 18,
+    "strong_changes_ge_75": 10,
+    "hard_changes_ge_110": 4,
+    "events_seconds": [
+      15.867,
+      26.367,
+      34.433,
+      37.267,
+      38.183,
+      40.433,
+      60.45,
+      67.083,
+      71.583,
+      73.183,
+      74.233,
+      77.2,
+      91.283,
+      93.55,
+      96.35,
+      106.733,
+      107.45,
+      110.017
+    ],
+    "hard_events": [
+      {
+        "time": 38.183,
+        "score": 122.5
+      },
+      {
+        "time": 91.283,
+        "score": 193.7
+      },
+      {
+        "time": 96.35,
+        "score": 151.3
+      },
+      {
+        "time": 110.017,
+        "score": 116.8
+      }
+    ],
+    "median_event_spacing_seconds": 2.833
+  }
+}

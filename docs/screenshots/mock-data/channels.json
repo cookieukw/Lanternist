@@ -1,0 +1,40 @@
+{
+  "note": "Fictional channels used only in the documentation screenshots. No real token, client secret or API key is included.",
+  "generatedAt": "2026-12-22",
+  "channels": [
+    {
+      "channelId": "UC44baad7b653d10827a2b06",
+      "title": "Arquivo Urbano",
+      "customUrl": "@arquivourbano",
+      "canUpload": true,
+      "scopes": [
+        "https://www.googleapis.com/auth/youtube.readonly",
+        "https://www.googleapis.com/auth/yt-analytics.readonly",
+        "https://www.googleapis.com/auth/youtube.upload",
+        "https://www.googleapis.com/auth/youtube.force-ssl"
+      ]
+    },
+    {
+      "channelId": "UC98b9bdfa73352037b3ee55",
+      "title": "Oficina das Cidades",
+      "customUrl": "@oficinadascidades",
+      "canUpload": true,
+      "scopes": [
+        "https://www.googleapis.com/auth/youtube.readonly",
+        "https://www.googleapis.com/auth/yt-analytics.readonly",
+        "https://www.googleapis.com/auth/youtube.upload",
+        "https://www.googleapis.com/auth/youtube.force-ssl"
+      ]
+    },
+    {
+      "channelId": "UC5720ce03f7e92483a13d8d",
+      "title": "Sinal de Obra",
+      "customUrl": "@sinaldeobra",
+      "canUpload": false,
+      "scopes": [
+        "https://www.googleapis.com/auth/youtube.readonly",
+        "https://www.googleapis.com/auth/yt-analytics.readonly"
+      ]
+    }
+  ]
+}

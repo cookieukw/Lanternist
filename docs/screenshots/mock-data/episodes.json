@@ -1,0 +1,41 @@
+{
+  "note": "Fictional episodes from the demo workspace. All titles, numbers and statuses are made up for the screenshots. Stage names use the English UI labels.",
+  "episodes": [
+    {
+      "id": "01-cidade-que-cabia-num-quarteirao",
+      "title": "A cidade que cabia num quarteirão",
+      "stage": "Master in review",
+      "gates": {"roteiro_8_9_min": true, "fontes_checadas": true, "assets_completos": true, "roughcut": true, "tts": true, "sync": true, "master": false}
+    },
+    {
+      "id": "02-ponte-que-atravessa-o-rio-duas-vezes",
+      "title": "A ponte que atravessa o rio duas vezes",
+      "stage": "Asset preparation",
+      "gates": {"roteiro_8_9_min": true, "fontes_checadas": true, "assets_completos": false, "roughcut": false, "tts": false, "sync": false, "master": false}
+    },
+    {
+      "id": "03-viaduto-que-virou-praca-suspensa",
+      "title": "O viaduto que virou praça suspensa",
+      "stage": "Source check",
+      "gates": {"roteiro_8_9_min": true, "fontes_checadas": false, "assets_completos": false, "roughcut": false, "tts": false, "sync": false, "master": false}
+    },
+    {
+      "id": "04-bairro-que-cresceu-sobre-um-rio",
+      "title": "O bairro que cresceu sobre um rio",
+      "stage": "Script approval",
+      "gates": {"roteiro_8_9_min": false, "fontes_checadas": true, "assets_completos": false, "roughcut": false, "tts": false, "sync": false, "master": false}
+    },
+    {
+      "id": "05-torre-que-nunca-recebeu-moradores",
+      "title": "A torre que nunca recebeu moradores",
+      "stage": "Master approved",
+      "gates": {"roteiro_8_9_min": true, "fontes_checadas": true, "assets_completos": true, "roughcut": true, "tts": true, "sync": true, "master": true}
+    },
+    {
+      "id": "06-parque-que-so-existia-no-papel",
+      "title": "O parque que só existia no papel",
+      "stage": "Master approved",
+      "gates": {"roteiro_8_9_min": true, "fontes_checadas": true, "assets_completos": true, "roughcut": true, "tts": true, "sync": true, "master": true}
+    }
+  ]
+}

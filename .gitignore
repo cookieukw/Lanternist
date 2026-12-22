@@ -1,9 +1,9 @@
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.venv/
-venv/
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+build/
+*.tsbuildinfo
 
 # Local secrets and runtime data
 .env
@@ -16,42 +16,15 @@ venv/
 client_secret*.json
 youtube-grant-*.json
 
-# Node / Remotion / landing builds
-node_modules/
-landing/node_modules/
-remotion/node_modules/
-landing/dist/
-remotion/out/
-dist/
-build/
-
-# Generated media and previews
-assets/style_demos/*.mp4
-remotion/public/punkzine-v2/
-remotion/public/punkzine/*.png
-remotion/public/punkzine/*.gif
-**/video/out/
-**/renders/
-**/audio/
-**/video/**/assets/
-**/video/**/.media/
-**/video/**/.thumbnail-upload/
-web/.vite/
-*.tsbuildinfo
-*.bak
-
 # Local development leftovers
-web/server/.tmp-*
-
-# Local ebook build artifacts
-ebook/*.pdf
-ebook/*.epub
-ebook/*.html
-ebook/cover.png
-ebook/cover-3d.png
+server/.tmp-*
+*.log
+*.bak
+docs/**/*.zip
 
 # OS/editor
 .DS_Store
 Thumbs.db
+.directory
 .idea/
 .vscode/

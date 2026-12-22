@@ -1,0 +1,152 @@
+[
+  {
+    "episode": "casas-impressas-3d-falhando",
+    "humanizer_changed_paragraphs": 11,
+    "confirmar_markers": 6,
+    "source_urls": 1,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:44.906677+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "torre-billionaires-row",
+    "humanizer_changed_paragraphs": 12,
+    "confirmar_markers": 8,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:44.924369+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "elliot-lake-falha-projeto",
+    "humanizer_changed_paragraphs": 11,
+    "confirmar_markers": 11,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:44.944349+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "sphere-fracasso",
+    "humanizer_changed_paragraphs": 10,
+    "confirmar_markers": 7,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:44.968273+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "taum-sauk-barragem",
+    "humanizer_changed_paragraphs": 10,
+    "confirmar_markers": 10,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.007044+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "torres-dubai-rompendo",
+    "humanizer_changed_paragraphs": 11,
+    "confirmar_markers": 8,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.027078+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "colapso-ponte-fatal",
+    "humanizer_changed_paragraphs": 11,
+    "confirmar_markers": 6,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.046744+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "pontes-nao-afundam",
+    "humanizer_changed_paragraphs": 12,
+    "confirmar_markers": 7,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.065499+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "barragem-california-rompe",
+    "humanizer_changed_paragraphs": 11,
+    "confirmar_markers": 6,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.085364+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "ponte-melbourne-colapso",
+    "humanizer_changed_paragraphs": 11,
+    "confirmar_markers": 3,
+    "source_urls": 1,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.103695+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "falhas-arquitetonicas",
+    "humanizer_changed_paragraphs": 13,
+    "confirmar_markers": 7,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.123351+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "forest-city-malaysia",
+    "humanizer_changed_paragraphs": 11,
+    "confirmar_markers": 11,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.141413+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "torre-texas-afundando",
+    "humanizer_changed_paragraphs": 11,
+    "confirmar_markers": 3,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.162117+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "tunel-uttarkashi-colapsa",
+    "humanizer_changed_paragraphs": 11,
+    "confirmar_markers": 7,
+    "source_urls": 1,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.181408+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  },
+  {
+    "episode": "banana-tower-nyc",
+    "humanizer_changed_paragraphs": 10,
+    "confirmar_markers": 6,
+    "source_urls": 0,
+    "merchan_text_present": true,
+    "reviewed_at": "2026-11-29T08:43:45.199661+00:00",
+    "factual_gate": false,
+    "humanizer_gate": true
+  }
+]
